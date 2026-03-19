@@ -6,7 +6,7 @@ const plans = [
   {
     name: "Starter",
     icon: Zap,
-    price: "€3,500",
+    price: "GHS3,500",
     period: "/mo",
     features: [
       "2 social media platforms",
@@ -22,7 +22,7 @@ const plans = [
   {
     name: "Business Growth",
     icon: Crown,
-    price: "€5,000",
+    price: "GHS5,000",
     period: "/mo",
     features: [
       "3 social media platforms",
@@ -39,7 +39,7 @@ const plans = [
   {
     name: "Premium",
     icon: Rocket,
-    price: "€7,000",
+    price: "GHS7,000",
     period: "/mo",
     features: [
       "4 social media platforms",
@@ -56,10 +56,10 @@ const plans = [
 ];
 
 const addons = [
-  { name: "Extra Visit", price: "€500" },
-  { name: "Influencer Campaign", price: "€1,000+" },
+  { name: "Extra Visit", price: "GHS500" },
+  { name: "Influencer Campaign", price: "GHS1,000+" },
   { name: "Activations", price: "Custom" },
-  { name: "CRM Setup", price: "€1,500" },
+  { name: "CRM Setup", price: "GHS1,500" },
   { name: "Photo/Video Production", price: "Custom" },
 ];
 
